@@ -131,7 +131,6 @@ void computer_guess()
     }
 }
 
-
 int main()
 try
 {
